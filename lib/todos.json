@@ -1,0 +1,12 @@
+[
+    {
+        "id": 0,
+        "title": "Einkaufen",
+        "completed": false
+    },
+    {
+        "id": 1,
+        "title": "Putzen",
+        "completed": true
+    }
+]
