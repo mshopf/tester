@@ -11,7 +11,7 @@ export default function TodoEntry ({ todo }: { todo: Todo }) {
         <li>
             <input type="checkbox" checked={state} onChange={
                 async e => { setState (e.target.checked);
-                       await updateTodo (todo.id, e.target.checked);
+                       await updateTodo ( { id: todo.id, completed: e.target.checked });
                      }
                 }/>
             &nbsp; {todo.title}
